@@ -1,0 +1,22 @@
+{
+  "Tarefas" : [
+    {
+      "id": 1,
+      "title": "Estudar JavaScript",
+      "isDone": false,
+      "isFavorite": false
+    },
+    {
+      "id": 2,
+      "title": "Fazer compras",
+      "isDone": false,
+      "isFavorite": false
+    },
+    {
+      "id": 3,
+      "title": "Exercitar-se",
+      "isDone": false,
+      "isFavorite": false
+    }
+  ]
+}
