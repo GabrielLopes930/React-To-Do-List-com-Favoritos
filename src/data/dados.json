@@ -2,19 +2,19 @@
   "Tarefas" : [
     {
       "id": 1,
-      "title": "Estudar JavaScript",
+      "text": "Estudar JavaScript",
       "isDone": false,
       "isFavorite": false
     },
     {
       "id": 2,
-      "title": "Fazer compras",
+      "text": "Fazer compras",
       "isDone": false,
       "isFavorite": false
     },
     {
       "id": 3,
-      "title": "Exercitar-se",
+      "text": "Exercitar-se",
       "isDone": false,
       "isFavorite": false
     }

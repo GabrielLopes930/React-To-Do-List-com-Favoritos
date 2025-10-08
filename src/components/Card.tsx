@@ -15,10 +15,13 @@ export default function Card({ item, onToggleFavorite, onToggleDone }: Props) {
         padding: 16,
         borderRadius: 8,
         minWidth: 200,
+        textAlign: "center",
+        backgroundColor: item.isDone ? "#f0f0f0" : "white",
       }}
     >
-      <h3>{item.text}</h3>
-      <p>Concluída: {item.isDone ? "Sim" : "Não"}</p>
+      <h3 style={{ textDecoration: item.isDone ? "line-through" : "none" }}>
+        {item.text}
+      </h3>
       <button
         onClick={() => onToggleFavorite(item.id)}
         style={{ fontSize: 20, marginRight: 8 }}

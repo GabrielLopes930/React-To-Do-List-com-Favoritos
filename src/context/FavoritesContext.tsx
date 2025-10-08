@@ -6,6 +6,7 @@ type FavoritesContextType = {
   tarefas: DataItem[];
   toggleFavorite: (id: number) => void;
   toggleDone: (id: number) => void;
+  addTarefa: (text: string) => void;
 };
 
 const FavoritesContext = createContext<FavoritesContextType | undefined>(
@@ -29,8 +30,20 @@ export function FavoritesProvider({ children }: { children: React.ReactNode }) {
     );
   }
 
+  function addTarefa(text: string) {
+    const nova = {
+      id: Date.now(),
+      text,
+      isDone: false,
+      isFavorite: false,
+    };
+    setTarefas((tarefas) => [...tarefas, nova]);
+  }
+
   return (
-    <FavoritesContext.Provider value={{ tarefas, toggleFavorite, toggleDone }}>
+    <FavoritesContext.Provider
+      value={{ tarefas, toggleFavorite, toggleDone, addTarefa }}
+    >
       {children}
     </FavoritesContext.Provider>
   );
